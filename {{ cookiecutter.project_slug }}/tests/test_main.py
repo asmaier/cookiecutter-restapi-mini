@@ -1,8 +1,8 @@
 from fastapi.testclient import TestClient
 
-from {{ cookiecutter.project_slug }}.main import app
-from {{ cookiecutter.project_slug }} import __name__ as pkg_name
-from {{ cookiecutter.project_slug }} import __version__ as pkg_version
+from {{ cookiecutter.project_package_name }} import __name__ as pkg_name
+from {{ cookiecutter.project_package_name }} import __version__ as pkg_version
+from {{ cookiecutter.project_package_name }}.main import app
 
 client = TestClient(app)
 
